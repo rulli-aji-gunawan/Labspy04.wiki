@@ -1,0 +1,1 @@
+![ListKosong](![image](https://user-images.githubusercontent.com/56189248/69474192-84d3b300-0df0-11ea-9912-96b9bb5906dd.png))
