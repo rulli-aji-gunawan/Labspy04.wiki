@@ -1,1 +1,1 @@
-![HasilAkhir](https://user-images.githubusercontent.com/56189248/69474288-d7619f00-0df1-11ea-99a7-7f171a33aa18.png)
+![HasilAkhir](https://user-images.githubusercontent.com/56189248/69647737-9b9e3200-109c-11ea-9294-3d8256bd26c0.png)
